@@ -1,8 +1,13 @@
 # Noesys-Hub — istruzioni per Claude
 
+> **Questo è l'«Hub allenamento ICF»: IN USO** (scambio servizi e pro bono). Non è congelato
+> (Germano, 26/11/2026). L'altro Hub, `~/Developer/Noesys_Hub`, è l'«Hub Noesys». Il nome della
+> cartella resta questo.
+
 Il CRM di Noesys. Node/Express, PostgreSQL su Railway. **È IN PRODUZIONE e non deve mai fermarsi.**
-Le regole di lavoro con Germano stanno in `~/.claude/CLAUDE.md`. Lo stato dei lavori sta nella
-memoria automatica (`noesys-mappa-cantieri`). Qui c'è solo **come è fatta questa applicazione**.
+Le regole di lavoro con Germano stanno in `~/.claude/CLAUDE.md`, quelle di Noesys in
+`iCloud/Noesys/CLAUDE.md`. Cos'è Noesys oggi e le scadenze stanno nella memoria automatica
+(`noesys-scheda`, `noesys-due-hub`). Qui c'è solo **come è fatta questa applicazione**.
 
 ## Com'è fatta
 
