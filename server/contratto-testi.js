@@ -24,9 +24,9 @@ const PROFESSIONISTA = {
   sede: null,
   piva: null,
   pec: null,
-  email: 'info@noesys.it',
+  email: 'info@noesys-group.com',
   telefono: '+39 335 6700378',
-  sito: 'www.noesys.it',
+  sito: 'www.noesys-group.com',
 };
 
 // ⚠️ I soldi si scrivono in UN SOLO modo in tutto l'Hub. La prima stesura di
